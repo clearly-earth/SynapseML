@@ -56,3 +56,9 @@ node_modules/
 # Misc
 .bsp
 website/.docusaurus
+
+# Notebooks
+.ipynb_checkpoints
+
+# Env Variables
+*.env

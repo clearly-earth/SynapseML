@@ -1,0 +1,17 @@
+version: '3.3'
+
+services:
+  synapseml_ez:
+    build:
+      context: .
+      dockerfile: ./tools/docker/earnzero/Dockerfile
+    image: synapseml_ez_image:latest
+    volumes:
+      - ./notebooks:/notebooks
+      - ./notebooks_ez:/notebooks_ez
+      - ../BigDataStorage:/data
+    ports:
+      - 8888:8888
+    env_file:
+      - ./env-develop.env
+    entrypoint: jupyter lab
